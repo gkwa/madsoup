@@ -15,7 +15,7 @@ jobs:
     - name: Checkout
       uses: actions/checkout@v7
     - name: Build
-      uses: isbang/compose-action@v3.2.2
+      uses: isbang/compose-action@v3.2.3
       with:
         compose-file: ./docker-compose.yaml
         services: |
